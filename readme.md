@@ -7,7 +7,7 @@ This project demonstrates a complete authentication flow using session-based API
 
 ## 🚀 Live Demo
 
-  https://auth-app-freeapi.netlify.app
+https://build-an-authentication-app-eight.vercel.app/
 
 ---
 

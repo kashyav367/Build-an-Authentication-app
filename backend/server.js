@@ -9,11 +9,11 @@ app.use(cookieParser());
 
 
 app.use(cors({
-  origin: "https://auth-app-freeapi.netlify.app",
+  origin: "https://build-an-authentication-app-eight.vercel.app/users",
   credentials: true
 }));
 
-const BASE = "https://api.freeapi.app/api/v1/users";
+const BASE = "https://build-an-authentication-app-eight.vercel.app/users";
 
 
 app.post("/login", async (req, res) => {
